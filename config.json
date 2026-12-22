@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2026-12-22T12:16:00Z",
+  "brand": {
+    "appName": "RaichuTV",
+    "tagline": "Siempre en vivo.",
+    "announcement": ""
+  },
+  "livePlaylists": [
+    {
+      "id": "raichu_daily_verified",
+      "name": "RaichuTV Verificada Diaria (Auto-limpia)",
+      "url": "https://raw.githubusercontent.com/imyragency-cmyk/raichutv/main/playlists/verified_raichutv.m3u",
+      "enabled": true,
+      "order": 0
+    },
+    {
+      "id": "raichu_verified_builtin",
+      "name": "RaichuTV Verificada (Respaldo embebido)",
+      "url": "asset://verified_spanish.m3u",
+      "enabled": false,
+      "order": 1
+    },
+    {
+      "id": "argentina_ar",
+      "name": "Argentina · iptv-org",
+      "url": "https://iptv-org.github.io/iptv/countries/ar.m3u",
+      "enabled": false,
+      "order": 2
+    },
+    {
+      "id": "iptv_org_spa",
+      "name": "Español · iptv-org",
+      "url": "https://iptv-org.github.io/iptv/languages/spa.m3u",
+      "enabled": false,
+      "order": 3
+    },
+    {
+      "id": "tnt_serie_sv",
+      "name": "TNT serie · IPTV SV",
+      "url": "https://raw.githubusercontent.com/JMigue85/IPTV-SV/efc8db06df2aac44c794f91c2bc2e14f10f59026/IPTVSV.m3u",
+      "enabled": false,
+      "order": 4
+    },
+    {
+      "id": "iptv_sv_alt",
+      "name": "IPTV SV · Alternativa",
+      "url": "https://raw.githubusercontent.com/JMigue85/IPTV-SV/00ff5f62b9b3170481ef84e81228282540dc760f/IPTVSV.m3u",
+      "enabled": false,
+      "order": 5
+    },
+    {
+      "id": "cartoons_latino",
+      "name": "Cartoons Latino",
+      "url": "https://gist.githubusercontent.com/arevalocarloseduardo/2efb8f7003237dc20a32d5fdfde27d76/raw/f1bfa6f9f6778b063bd5aee984124a82ffe49ef8/cartoons-latino.m3u",
+      "enabled": false,
+      "order": 6
+    },
+    {
+      "id": "all_animation",
+      "name": "All Animation",
+      "url": "https://gist.githubusercontent.com/lquessenberry/61893fd8f98372306371dee2741c5d93/raw/d418c80bdc66ab66856c11a8a239cafe0f66154d/all-animation.m3u",
+      "enabled": false,
+      "order": 7
+    },
+    {
+      "id": "iptv_org_sports",
+      "name": "Deportes · iptv-org",
+      "url": "https://iptv-org.github.io/iptv/categories/sports.m3u",
+      "enabled": false,
+      "order": 8
+    },
+    {
+      "id": "delmitv_es",
+      "name": "Delmi TV · Español",
+      "url": "https://raw.githubusercontent.com/delmitv/lista-IPTV/main/lista.m3u",
+      "enabled": false,
+      "order": 9
+    },
+    {
+      "id": "free_tv_global",
+      "name": "Free-TV · Mundial",
+      "url": "https://raw.githubusercontent.com/Free-TV/IPTV/master/playlist.m3u8",
+      "enabled": false,
+      "order": 10
+    }
+  ],
+  "vodPlaylists": [],
+  "epgUrls": [
+    "https://teleonline.github.io/epg/epg.xml.gz"
+  ],
+  "update": {
+    "latestVersionCode": 1,
+    "latestVersionName": "1.0.0",
+    "apkUrl": "https://github.com/imyragency-cmyk/raichutv/releases/download/v1.0.0/RaichuTV-1.0.0.apk",
+    "releaseNotes": "Lanzamiento inicial de RaichuTV 1.0.0.",
+    "forceUpdate": false
+  }
+}
