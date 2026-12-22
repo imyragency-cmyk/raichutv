@@ -342,17 +342,173 @@
     showToast("Lista Live TV agregada. Recordá tocar 'Publicar en GitHub'.");
   };
 
-  $("vodModeM3u").onclick = () => {
-    $("vodModeM3u").classList.add("active");
-    $("vodModeXtream").classList.remove("active");
-    $("vodFormM3u").classList.remove("hidden");
-    $("vodFormXtream").classList.add("hidden");
+  function setVodTab(mode) {
+    ["vodModeM3u", "vodModeXtream", "vodModeTxt"].forEach((id) => $(id).classList.remove("active"));
+    ["vodFormM3u", "vodFormXtream", "vodFormTxt"].forEach((id) => $(id).classList.add("hidden"));
+    if (mode === "m3u") {
+      $("vodModeM3u").classList.add("active");
+      $("vodFormM3u").classList.remove("hidden");
+    } else if (mode === "xtream") {
+      $("vodModeXtream").classList.add("active");
+      $("vodFormXtream").classList.remove("hidden");
+    } else {
+      $("vodModeTxt").classList.add("active");
+      $("vodFormTxt").classList.remove("hidden");
+    }
+  }
+
+  $("vodModeM3u").onclick = () => setVodTab("m3u");
+  $("vodModeXtream").onclick = () => setVodTab("xtream");
+  $("vodModeTxt").onclick = () => setVodTab("txt");
+
+  const SERIES_EP_RE = /(?:\bS(\d{1,2})\s*E(\d{1,3})\b|\bT(\d{1,2})\s*E(\d{1,3})\b|\b(\d{1,2})x(\d{1,3})\b)/i;
+  const XTREAM_URL_RE = /^(https?:\/\/[^/\s]+)\/(?:live|movie|series)\/([^/\s]+)\/([^/\s]+)\/[^/\s]+$/i;
+
+  function parseVodTxt(raw) {
+    const entries = [];
+    let extinf = "", title = "";
+    for (const lineRaw of (raw || "").split(/\r?\n/)) {
+      const line = lineRaw.trim();
+      if (!line || line.toUpperCase().startsWith("#EXTM3U")) continue;
+      if (line.startsWith("#EXTINF:")) {
+        extinf = line;
+        const comma = line.lastIndexOf(",");
+        title = comma >= 0 ? line.slice(comma + 1).trim() : "VOD";
+        continue;
+      }
+      if (line.startsWith("#")) continue;
+      if (/^https?:\/\//i.test(line)) {
+        if (!extinf) {
+          title = line.split("/").pop() || "VOD";
+          extinf = `#EXTINF:-1 group-title="VOD",${title}`;
+        }
+        entries.push({ extinf, title, url: line });
+        extinf = "";
+        title = "";
+      }
+    }
+    let movies = 0, episodes = 0;
+    const seriesSet = new Set();
+    let detectedXtream = null;
+    for (const e of entries) {
+      const m = e.title.match(SERIES_EP_RE);
+      if (m) {
+        episodes++;
+        const show = e.title.slice(0, m.index).replace(/[\-–:|]+\s*$/, "").trim() || e.title;
+        seriesSet.add(show.toLowerCase());
+      } else {
+        movies++;
+      }
+      if (!detectedXtream) {
+        const xm = e.url.match(XTREAM_URL_RE);
+        if (xm) detectedXtream = { server: xm[1], username: xm[2], password: xm[3] };
+      }
+    }
+    return { entries, movies, episodes, seriesCount: seriesSet.size, detectedXtream };
+  }
+
+  let lastParsedTxt = null;
+  function refreshVodTxtPreview() {
+    const raw = $("newVodTxtContent").value;
+    lastParsedTxt = parseVodTxt(raw);
+    if (!lastParsedTxt.entries.length) {
+      $("vodTxtSummary").textContent = "Pegá o cargá un archivo para ver el resumen detectado.";
+      $("btnExtractXtreamFromTxt").classList.add("hidden");
+      return;
+    }
+    let msg = `Detectado: ${lastParsedTxt.entries.length} enlaces · ${lastParsedTxt.movies} películas · ${lastParsedTxt.seriesCount} series (${lastParsedTxt.episodes} episodios).`;
+    if (lastParsedTxt.detectedXtream) {
+      msg += ` También se detectó servidor Xtream (${lastParsedTxt.detectedXtream.server}).`;
+      $("btnExtractXtreamFromTxt").classList.remove("hidden");
+    } else {
+      $("btnExtractXtreamFromTxt").classList.add("hidden");
+    }
+    $("vodTxtSummary").textContent = msg;
+  }
+
+  $("newVodTxtContent").addEventListener("input", refreshVodTxtPreview);
+  $("fileVodTxt").addEventListener("change", (ev) => {
+    const file = ev.target.files?.[0];
+    if (!file) return;
+    if (!$("newVodTxtName").value.trim()) {
+      $("newVodTxtName").value = file.name.replace(/\.(txt|m3u8?)$/i, "");
+    }
+    const reader = new FileReader();
+    reader.onload = () => {
+      $("newVodTxtContent").value = reader.result || "";
+      refreshVodTxtPreview();
+    };
+    reader.readAsText(file);
+  });
+
+  $("btnExtractXtreamFromTxt").onclick = () => {
+    if (!lastParsedTxt?.detectedXtream) return;
+    const xt = lastParsedTxt.detectedXtream;
+    const name = $("newVodTxtName").value.trim() || "Xtream Demo";
+    config.vodPlaylists = config.vodPlaylists || [];
+    config.vodPlaylists.push({
+      id: "xt_" + Date.now(),
+      name,
+      type: "xtream",
+      server: xt.server,
+      username: xt.username,
+      password: xt.password,
+      enabled: true
+    });
+    saveLocalConfig();
+    renderVodList();
+    showToast(`Servidor Xtream '${name}' agregado. Tocá 'Publicar en GitHub' para aplicarlo.`);
   };
-  $("vodModeXtream").onclick = () => {
-    $("vodModeXtream").classList.add("active");
-    $("vodModeM3u").classList.remove("active");
-    $("vodFormXtream").classList.remove("hidden");
-    $("vodFormM3u").classList.add("hidden");
+
+  $("btnUploadVodTxt").onclick = async () => {
+    refreshVodTxtPreview();
+    if (!lastParsedTxt?.entries.length) {
+      return showToast("Cargá o pegá al menos un bloque #EXTINF + URL válida.", true);
+    }
+    saveGhSettings();
+    const { owner, repo, branch, token } = ghSettings;
+    if (!token) {
+      return showToast("Configurá primero tu GitHub Personal Access Token en 'Conexión GitHub'.", true);
+    }
+    const name = $("newVodTxtName").value.trim() || "VOD Demo";
+    const slug = name.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "") || "vod-demo";
+    const remotePath = `playlists/vod-${slug}.m3u`;
+    const m3uLines = ["#EXTM3U"];
+    const seen = new Set();
+    for (const e of lastParsedTxt.entries) {
+      if (seen.has(e.url)) continue;
+      seen.add(e.url);
+      m3uLines.push(e.extinf, e.url);
+    }
+    const contentB64 = btoa(unescape(encodeURIComponent(m3uLines.join("\n") + "\n")));
+    const apiUrl = `https://api.github.com/repos/${owner}/${repo}/contents/${remotePath}`;
+    const headers = {
+      Accept: "application/vnd.github+json",
+      Authorization: `Bearer ${token}`,
+      "Content-Type": "application/json"
+    };
+    try {
+      showToast("Subiendo archivo VOD a GitHub...");
+      let sha = null;
+      const check = await fetch(`${apiUrl}?ref=${encodeURIComponent(branch)}`, { headers });
+      if (check.ok) sha = (await check.json()).sha;
+      const payload = { message: `RaichuTV Studio: subir ${remotePath}`, content: contentB64, branch };
+      if (sha) payload.sha = sha;
+      const put = await fetch(apiUrl, { method: "PUT", headers, body: JSON.stringify(payload) });
+      if (!put.ok) throw new Error("HTTP " + put.status);
+
+      const rawUrl = `https://raw.githubusercontent.com/${owner}/${repo}/${branch}/${remotePath}`;
+      config.vodPlaylists = (config.vodPlaylists || []).filter((x) => x.id !== `vod_${slug}`);
+      config.vodPlaylists.push({ id: `vod_${slug}`, name, type: "m3u", url: rawUrl, enabled: true });
+      saveLocalConfig();
+      renderVodList();
+      await publishToGitHub();
+      $("newVodTxtContent").value = "";
+      $("newVodTxtName").value = "";
+      refreshVodTxtPreview();
+    } catch (e) {
+      showToast("Error subiendo el .TXT VOD: " + e.message, true);
+    }
   };
 
   $("btnAddVodM3u").onclick = () => {
