@@ -1,0 +1,256 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>RaichuTV Studio · Panel de Administración</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="wp-shell">
+    <aside class="wp-sidebar">
+      <div class="brand-box">
+        <div class="brand-mark">⚡</div>
+        <div>
+          <div class="brand-name">Raichu<span>TV</span></div>
+          <div class="brand-sub">Studio CMS</div>
+        </div>
+      </div>
+
+      <nav class="wp-nav" id="navMenu">
+        <button class="nav-item active" data-section="dashboard">🏠 Escritorio</button>
+        <button class="nav-item" data-section="live">📺 Listas TV en Vivo</button>
+        <button class="nav-item" data-section="vod">🎬 Películas y Series VOD</button>
+        <button class="nav-item" data-section="epg">🗓️ Guía EPG</button>
+        <button class="nav-item" data-section="updates">🚀 Actualizaciones APK</button>
+        <button class="nav-item" data-section="github">🔗 Conexión GitHub</button>
+      </nav>
+
+      <div class="sidebar-footer">
+        <button class="btn-primary full" id="btnPublishTop">Publicar en GitHub</button>
+        <button class="btn-secondary full" id="btnDownloadJson">Descargar config.json</button>
+      </div>
+    </aside>
+
+    <main class="wp-main">
+      <header class="wp-topbar">
+        <div>
+          <h1 id="pageTitle">Escritorio</h1>
+          <div class="subtitle" id="syncStatus">Listo · Repo objetivo: imyragency-cmyk/raichutv</div>
+        </div>
+        <div class="top-actions">
+          <button class="btn-secondary" id="btnLoadGithub">⬇ Cargar de GitHub</button>
+          <label class="btn-secondary file-btn">
+            📂 Importar JSON
+            <input type="file" id="fileImportJson" accept=".json" hidden />
+          </label>
+        </div>
+      </header>
+
+      <div id="toast" class="toast hidden"></div>
+
+      <!-- DASHBOARD -->
+      <section class="panel active" id="sec-dashboard">
+        <div class="stats-grid">
+          <div class="stat-card">
+            <div class="stat-label">Listas TV Activas</div>
+            <div class="stat-val" id="statLive">0</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-label">Fuentes VOD Activas</div>
+            <div class="stat-val" id="statVod">0</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-label">Guías EPG</div>
+            <div class="stat-val" id="statEpg">0</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-label">Versión APK</div>
+            <div class="stat-val" id="statVer">1.0.0</div>
+          </div>
+        </div>
+
+        <div class="card">
+          <h2>Marca y Aviso en Inicio</h2>
+          <p class="hint">Si escribís un aviso, aparecerá como cartel destacado en la pantalla de Inicio de todos los televisores y celulares con RaichuTV.</p>
+          <div class="form-grid">
+            <label>
+              <span>Nombre de la app</span>
+              <input id="brandName" type="text" value="RaichuTV" />
+            </label>
+            <label>
+              <span>Eslogan</span>
+              <input id="brandTagline" type="text" value="Siempre en vivo." />
+            </label>
+          </div>
+          <label class="full-field">
+            <span>Aviso global (opcional)</span>
+            <input id="brandAnnouncement" type="text" placeholder="Ej: ¡Se sumaron nuevos canales deportivos y películas!" />
+          </label>
+        </div>
+
+        <div class="card">
+          <h2>Cómo funciona sin recompilar</h2>
+          <ol class="steps-list">
+            <li>Configurá tu <b>Personal Access Token</b> una sola vez en <b>Conexión GitHub</b> (queda guardado solo en tu navegador).</li>
+            <li>Agregá, editá o reemplazá listas caídas en <b>Listas TV en Vivo</b> o <b>Películas y Series VOD</b>.</li>
+            <li>Tocá <b>Publicar en GitHub</b>: se actualiza <code>config.json</code> en <code>imyragency-cmyk/raichutv</code> y todas las apps RaichuTV cargan las listas nuevas automáticamente (ocultas para el usuario final).</li>
+          </ol>
+        </div>
+      </section>
+
+      <!-- LIVE TV -->
+      <section class="panel" id="sec-live">
+        <div class="card">
+          <h2>Agregar nueva lista M3U (TV en Vivo)</h2>
+          <div class="form-grid">
+            <label>
+              <span>Nombre interno (solo visible para vos)</span>
+              <input id="newLiveName" type="text" placeholder="Ej: Argentina Principal" />
+            </label>
+            <label>
+              <span>URL M3U / M3U8</span>
+              <input id="newLiveUrl" type="url" placeholder="https://raw.githubusercontent.com/.../lista.m3u" />
+            </label>
+          </div>
+          <button class="btn-primary" id="btnAddLive">+ Agregar lista Live TV</button>
+        </div>
+
+        <div class="card">
+          <h2>Listas cargadas (se fusionan en orden, ocultas en la app)</h2>
+          <div id="liveListContainer" class="table-list"></div>
+        </div>
+      </section>
+
+      <!-- VOD -->
+      <section class="panel" id="sec-vod">
+        <div class="card">
+          <h2>Agregar fuente VOD (Películas y Series)</h2>
+          <div class="tabs-inline">
+            <button class="chip active" id="vodModeM3u">Lista M3U VOD</button>
+            <button class="chip" id="vodModeXtream">Servidor Xtream Codes</button>
+          </div>
+
+          <div id="vodFormM3u">
+            <div class="form-grid">
+              <label>
+                <span>Nombre interno</span>
+                <input id="newVodM3uName" type="text" placeholder="Ej: Películas Latino 2026" />
+              </label>
+              <label>
+                <span>URL M3U VOD</span>
+                <input id="newVodM3uUrl" type="url" placeholder="https://.../peliculas.m3u" />
+              </label>
+            </div>
+            <button class="btn-primary" id="btnAddVodM3u">+ Agregar M3U VOD</button>
+          </div>
+
+          <div id="vodFormXtream" class="hidden">
+            <div class="form-grid">
+              <label>
+                <span>Nombre interno</span>
+                <input id="newVodXtName" type="text" placeholder="Ej: Servidor VOD Principal" />
+              </label>
+              <label>
+                <span>URL del Servidor</span>
+                <input id="newVodXtServer" type="url" placeholder="http://servidor.com:8080" />
+              </label>
+              <label>
+                <span>Usuario</span>
+                <input id="newVodXtUser" type="text" placeholder="usuario" />
+              </label>
+              <label>
+                <span>Contraseña</span>
+                <input id="newVodXtPass" type="text" placeholder="contraseña" />
+              </label>
+            </div>
+            <button class="btn-primary" id="btnAddVodXtream">+ Agregar Xtream Codes VOD</button>
+          </div>
+        </div>
+
+        <div class="card">
+          <h2>Fuentes VOD activas</h2>
+          <div id="vodListContainer" class="table-list"></div>
+        </div>
+      </section>
+
+      <!-- EPG -->
+      <section class="panel" id="sec-epg">
+        <div class="card">
+          <h2>Fuentes de Guía EPG (XMLTV)</h2>
+          <div class="form-row">
+            <input id="newEpgUrl" type="url" placeholder="https://teleonline.github.io/epg/epg.xml.gz" />
+            <button class="btn-primary" id="btnAddEpg">+ Agregar EPG</button>
+          </div>
+          <div id="epgListContainer" class="table-list"></div>
+        </div>
+      </section>
+
+      <!-- UPDATES -->
+      <section class="panel" id="sec-updates">
+        <div class="card">
+          <h2>Auto-actualización de RaichuTV</h2>
+          <p class="hint">Cuando subas un nuevo APK a GitHub Releases (en <code>imyragency-cmyk/raichutv/releases</code>), podés completar los datos acá o dejar que la app lo detecte sola desde el último Release.</p>
+          <div class="form-grid">
+            <label>
+              <span>Version Code (entero, ej: 2)</span>
+              <input id="updCode" type="number" min="1" value="1" />
+            </label>
+            <label>
+              <span>Version Name (ej: 1.0.1)</span>
+              <input id="updName" type="text" value="1.0.0" />
+            </label>
+          </div>
+          <label class="full-field">
+            <span>URL directa del APK (GitHub Release asset .apk)</span>
+            <input id="updApkUrl" type="url" placeholder="https://github.com/imyragency-cmyk/raichutv/releases/download/v1.0.1/RaichuTV-1.0.1.apk" />
+          </label>
+          <label class="full-field">
+            <span>Notas de la actualización</span>
+            <textarea id="updNotes" rows="4" placeholder="Mejoras incluidas en esta versión..."></textarea>
+          </label>
+          <label class="check-row">
+            <input id="updForce" type="checkbox" />
+            <span>Forzar actualización obligatoria al abrir la app</span>
+          </label>
+        </div>
+      </section>
+
+      <!-- GITHUB -->
+      <section class="panel" id="sec-github">
+        <div class="card">
+          <h2>Conexión directa con GitHub</h2>
+          <p class="hint">El token se guarda únicamente en <code>localStorage</code> de tu navegador (nunca se sube al repositorio). Creá un Fine-grained Personal Access Token con permiso <b>Contents: Read and write</b> solo para el repo <code>raichutv</code>.</p>
+          <div class="form-grid">
+            <label>
+              <span>Usuario / Organización</span>
+              <input id="ghOwner" type="text" value="imyragency-cmyk" />
+            </label>
+            <label>
+              <span>Repositorio</span>
+              <input id="ghRepo" type="text" value="raichutv" />
+            </label>
+            <label>
+              <span>Rama (Branch)</span>
+              <input id="ghBranch" type="text" value="main" />
+            </label>
+            <label>
+              <span>Archivo de configuración</span>
+              <input id="ghPath" type="text" value="config.json" />
+            </label>
+          </div>
+          <label class="full-field">
+            <span>GitHub Personal Access Token (PAT)</span>
+            <input id="ghToken" type="password" placeholder="github_pat_... o ghp_..." />
+          </label>
+          <div class="form-row">
+            <button class="btn-primary" id="btnSaveGh">Guardar conexión</button>
+            <button class="btn-secondary" id="btnTestGh">Probar y cargar config.json</button>
+          </div>
+        </div>
+      </section>
+    </main>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>
