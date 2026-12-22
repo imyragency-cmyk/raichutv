@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-22T12:56:44.460Z",
+  "updatedAt": "2026-12-22T12:57:44.267Z",
   "brand": {
     "appName": "RaichuTV",
     "tagline": "Siempre en vivo.",
@@ -141,6 +141,22 @@
       "name": "Lista_8",
       "type": "m3u",
       "url": "https://raw.githubusercontent.com/imyragency-cmyk/raichutv/main/playlists/vod-lista-8.m3u",
+      "enabled": true
+    },
+    {
+      "id": "xt_1797944246276",
+      "name": "Lista_6",
+      "type": "xtream",
+      "server": "http://starlatino.tv:8880",
+      "username": "DigitalService117f",
+      "password": "34JXLSjPwQA4",
+      "enabled": true
+    },
+    {
+      "id": "vod_lista-6",
+      "name": "Lista_6",
+      "type": "m3u",
+      "url": "https://raw.githubusercontent.com/imyragency-cmyk/raichutv/main/playlists/vod-lista-6.m3u",
       "enabled": true
     }
   ],
