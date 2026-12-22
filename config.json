@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-22T12:55:39.891Z",
+  "updatedAt": "2026-12-22T12:56:44.460Z",
   "brand": {
     "appName": "RaichuTV",
     "tagline": "Siempre en vivo.",
@@ -100,6 +100,47 @@
       "name": "Lista_10",
       "type": "m3u",
       "url": "https://raw.githubusercontent.com/imyragency-cmyk/raichutv/main/playlists/vod-lista-10.m3u",
+      "enabled": true
+    },
+    {
+      "id": "xt_1797944154636",
+      "name": "Lista_9",
+      "type": "xtream",
+      "server": "http://vivaelbetis.neospaxy.top:8080",
+      "username": "191709404411141",
+      "password": "32618032bdc9",
+      "enabled": true
+    },
+    {
+      "id": "vod_lista-9",
+      "name": "Lista_9",
+      "type": "m3u",
+      "url": "https://raw.githubusercontent.com/imyragency-cmyk/raichutv/main/playlists/vod-lista-9.m3u",
+      "enabled": true
+    },
+    {
+      "id": "xt_1797944174043",
+      "name": "Lista_8",
+      "type": "xtream",
+      "server": "http://neospaxy.top:8080",
+      "username": "4621755448830872",
+      "password": "a87441d3e2fe",
+      "enabled": true
+    },
+    {
+      "id": "xt_1797944195219",
+      "name": "Lista_8",
+      "type": "xtream",
+      "server": "http://neospaxy.top:8080",
+      "username": "4621755448830872",
+      "password": "a87441d3e2fe",
+      "enabled": true
+    },
+    {
+      "id": "vod_lista-8",
+      "name": "Lista_8",
+      "type": "m3u",
+      "url": "https://raw.githubusercontent.com/imyragency-cmyk/raichutv/main/playlists/vod-lista-8.m3u",
       "enabled": true
     }
   ],
