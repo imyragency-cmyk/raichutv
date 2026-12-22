@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-22T13:50:24Z",
+  "updatedAt": "2026-12-22T15:19:26Z",
   "brand": {
     "appName": "RaichuTV",
     "tagline": "Siempre en vivo.",
@@ -164,10 +164,10 @@
     "https://teleonline.github.io/epg/epg.xml.gz"
   ],
   "update": {
-    "latestVersionCode": 3,
-    "latestVersionName": "1.0.2",
-    "apkUrl": "https://github.com/imyragency-cmyk/raichutv/releases/download/v1.0.2/RaichuTV-1.0.2.apk",
-    "releaseNotes": "- Barra de reproducción con adelantar/retroceder 10s y reanudación automática en películas y series.\n- Mejoras de reproducción: buffer inteligente de 30s, Wi-Fi en alto rendimiento, adaptación fluida de codecs y foco de audio.\n- Interfaz limpia sin carteles técnicos.",
+    "latestVersionCode": 4,
+    "latestVersionName": "1.0.3",
+    "apkUrl": "https://github.com/imyragency-cmyk/raichutv/releases/download/v1.0.3/RaichuTV-1.0.3.apk",
+    "releaseNotes": "- Categorías en Películas y Series para móvil y selección con control remoto en Android TV.\n- Foco dorado bien visible y zoom en carátulas.\n- Arranque mucho más rápido en 2 fases + caché local.\n- Estabilidad mejorada y protección de memoria en Android TV.",
     "forceUpdate": false
   }
 }
