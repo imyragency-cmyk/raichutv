@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-22T12:57:44.267Z",
+  "updatedAt": "2026-12-22T12:59:57.339Z",
   "brand": {
     "appName": "RaichuTV",
     "tagline": "Siempre en vivo.",
@@ -165,9 +165,9 @@
   ],
   "update": {
     "latestVersionCode": 1,
-    "latestVersionName": "1.0.0",
-    "apkUrl": "https://github.com/imyragency-cmyk/raichutv/releases/download/v1.0.0/RaichuTV-1.0.0.apk",
-    "releaseNotes": "Lanzamiento inicial de RaichuTV 1.0.0.",
-    "forceUpdate": false
+    "latestVersionName": "1.0.1",
+    "apkUrl": "https://github.com/imyragency-cmyk/raichutv/releases/download/v1.0.1/RaichuTV-1.0.1.apk",
+    "releaseNotes": "Lanzamiento inicial de RaichuTV 1.0.1.",
+    "forceUpdate": true
   }
 }
