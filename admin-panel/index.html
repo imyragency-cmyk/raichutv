@@ -129,6 +129,7 @@
           <div class="tabs-inline">
             <button class="chip active" id="vodModeM3u">Lista M3U VOD</button>
             <button class="chip" id="vodModeXtream">Servidor Xtream Codes</button>
+            <button class="chip" id="vodModeTxt">📄 Subir archivo .TXT / .M3U</button>
           </div>
 
           <div id="vodFormM3u">
@@ -165,6 +166,29 @@
               </label>
             </div>
             <button class="btn-primary" id="btnAddVodXtream">+ Agregar Xtream Codes VOD</button>
+          </div>
+
+          <div id="vodFormTxt" class="hidden">
+            <p class="hint">Cargá un archivo <code>.txt</code> o <code>.m3u</code> (con bloques <code>#EXTINF</code> + enlaces de películas/series o Xtream) o pegá el texto abajo. Se analiza automáticamente y podés subirlo directo a tu repo en GitHub con un clic.</p>
+            <div class="form-grid">
+              <label>
+                <span>Nombre de esta lista VOD</span>
+                <input id="newVodTxtName" type="text" placeholder="Ej: Demo Series y Pelis" />
+              </label>
+              <label>
+                <span>Elegir archivo .txt / .m3u</span>
+                <input id="fileVodTxt" type="file" accept=".txt,.m3u,.m3u8" />
+              </label>
+            </div>
+            <label class="full-field">
+              <span>Contenido (.txt / M3U)</span>
+              <textarea id="newVodTxtContent" rows="6" placeholder="#EXTINF:-1 tvg-logo=&quot;...&quot; group-title=&quot;Series&quot;,Garfield S01 E17&#10;http://servidor:8880/series/usuario/clave/570416.mp4"></textarea>
+            </label>
+            <div id="vodTxtSummary" class="hint">Pegá o cargá un archivo para ver el resumen detectado.</div>
+            <div class="form-row">
+              <button class="btn-primary" id="btnUploadVodTxt">☁ Subir .TXT a GitHub y activar VOD</button>
+              <button class="btn-secondary hidden" id="btnExtractXtreamFromTxt">⚡ Extraer credenciales como servidor Xtream</button>
+            </div>
           </div>
         </div>
 
