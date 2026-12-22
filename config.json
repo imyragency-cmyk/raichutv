@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-22T12:43:51.699Z",
+  "updatedAt": "2026-12-22T12:16:00Z",
   "brand": {
     "appName": "RaichuTV",
     "tagline": "Siempre en vivo.",
@@ -90,10 +90,10 @@
     "https://teleonline.github.io/epg/epg.xml.gz"
   ],
   "update": {
-    "latestVersionCode": 1,
-    "latestVersionName": "1.0.0",
-    "apkUrl": "https://github.com/imyragency-cmyk/raichutv/releases/download/v1.0.0/RaichuTV-1.0.0.apk",
-    "releaseNotes": "Lanzamiento inicial de RaichuTV 1.0.0.",
+    "latestVersionCode": 2,
+    "latestVersionName": "1.0.1",
+    "apkUrl": "https://github.com/imyragency-cmyk/raichutv/releases/download/v1.0.1/RaichuTV-1.0.1.apk",
+    "releaseNotes": "- Mini-reproductor flotante tipo YouTube al cambiar de pestaña.\n- Picture-in-Picture automático al abrir otras apps.\n- Buscador instantáneo en segundo plano.\n- Nuevo loader animado del rayo eléctrico RaichuTV.",
     "forceUpdate": false
   }
 }
