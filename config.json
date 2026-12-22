@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-22T12:16:00Z",
+  "updatedAt": "2026-12-22T12:55:39.891Z",
   "brand": {
     "appName": "RaichuTV",
     "tagline": "Siempre en vivo.",
@@ -85,15 +85,32 @@
       "order": 10
     }
   ],
-  "vodPlaylists": [],
+  "vodPlaylists": [
+    {
+      "id": "xt_1797944080035",
+      "name": "Lista_10",
+      "type": "xtream",
+      "server": "http://starlatino.tv:8880",
+      "username": "claudio@874",
+      "password": "taQzWm6YHRz8",
+      "enabled": true
+    },
+    {
+      "id": "vod_lista-10",
+      "name": "Lista_10",
+      "type": "m3u",
+      "url": "https://raw.githubusercontent.com/imyragency-cmyk/raichutv/main/playlists/vod-lista-10.m3u",
+      "enabled": true
+    }
+  ],
   "epgUrls": [
     "https://teleonline.github.io/epg/epg.xml.gz"
   ],
   "update": {
-    "latestVersionCode": 2,
-    "latestVersionName": "1.0.1",
-    "apkUrl": "https://github.com/imyragency-cmyk/raichutv/releases/download/v1.0.1/RaichuTV-1.0.1.apk",
-    "releaseNotes": "- Mini-reproductor flotante tipo YouTube al cambiar de pestaña.\n- Picture-in-Picture automático al abrir otras apps.\n- Buscador instantáneo en segundo plano.\n- Nuevo loader animado del rayo eléctrico RaichuTV.",
+    "latestVersionCode": 1,
+    "latestVersionName": "1.0.0",
+    "apkUrl": "https://github.com/imyragency-cmyk/raichutv/releases/download/v1.0.0/RaichuTV-1.0.0.apk",
+    "releaseNotes": "Lanzamiento inicial de RaichuTV 1.0.0.",
     "forceUpdate": false
   }
 }
