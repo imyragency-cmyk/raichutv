@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-22T16:26:10Z",
+  "updatedAt": "2026-12-25T15:53:09Z",
   "brand": {
     "appName": "RaichuTV",
     "tagline": "Siempre en vivo.",
@@ -164,10 +164,10 @@
     "https://teleonline.github.io/epg/epg.xml.gz"
   ],
   "update": {
-    "latestVersionCode": 6,
-    "latestVersionName": "1.0.5",
-    "apkUrl": "https://github.com/imyragency-cmyk/raichutv/releases/download/v1.0.5/RaichuTV-1.0.5.apk",
-    "releaseNotes": "- Carga progresiva e instantánea de Películas y Series en paralelo.\n- Animación del rayo mientras termina de cargar el catálogo.",
+    "latestVersionCode": 7,
+    "latestVersionName": "1.0.6",
+    "apkUrl": "https://github.com/imyragency-cmyk/raichutv/releases/download/v1.0.6/RaichuTV-1.0.6.apk",
+    "releaseNotes": "- Bloqueo total de contenido adulto / +18 / XXX en canales, películas, series y categorías.\n- Selección de carátulas de alto contraste en Android TV (marco dorado 4dp, fondo naranja y badge ▶ VER).",
     "forceUpdate": false
   }
 }
