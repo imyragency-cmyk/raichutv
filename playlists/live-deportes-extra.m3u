@@ -1,0 +1,237 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="" tvg-name="ESPN" tvg-logo="http://108.175.13.7/logo/5d38ecb6c1ad2f245378728c.png" group-title="Deportes",ESPN
+http://108.175.13.7/live/4fe9013a-f218-4c11-bf96-5903e89595c7/f14fff5b60eb6993/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="ESPN 2" tvg-logo="http://108.175.13.7/logo/b8493953b772336ca314e8a1.png" group-title="Deportes",ESPN 2
+http://108.175.13.7/live/4fe9013a-f218-4c11-bf96-5903e89595c7/3f4b7ca3958e48de/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="ESPN 3" tvg-logo="http://108.175.13.7/logo/461993e947d41352e1bd59e6.png" group-title="Deportes",ESPN 3
+http://108.175.13.7/live/4fe9013a-f218-4c11-bf96-5903e89595c7/4a0acca0c3ef2d35/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="ESPN 4" tvg-logo="http://108.175.13.7/logo/aedf5c1eb4b3e27316440095.png" group-title="Deportes",ESPN 4
+http://108.175.13.7/live/4fe9013a-f218-4c11-bf96-5903e89595c7/ce837fca3c1e260a/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="ESPN 5" tvg-logo="http://108.175.13.7/logo/d8396f1020e4fa8520a2de9c.png" group-title="Deportes",ESPN 5
+http://108.175.13.7/live/4fe9013a-f218-4c11-bf96-5903e89595c7/e798bfb54f25a220/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="ESPN Deportes" tvg-logo="http://108.175.13.7/logo/c1217b590416d84983863804.png" group-title="Deportes",ESPN Deportes
+http://108.175.13.7/live/4fe9013a-f218-4c11-bf96-5903e89595c7/faf42cedb6f5b558/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="ESPN Plus 1" tvg-logo="http://108.175.13.7/logo/gen/RVNQTiBQbHVzIDE.png" group-title="Deportes",ESPN Plus 1
+http://108.175.13.7/live/4fe9013a-f218-4c11-bf96-5903e89595c7/a27de8ac352ca291/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="DSports" tvg-logo="http://108.175.13.7/logo/8178aca68499a2a6ec527c76.png" group-title="Deportes",DSports
+http://108.175.13.7/live/4fe9013a-f218-4c11-bf96-5903e89595c7/40fbd709c2d681ca/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="DSports 2" tvg-logo="http://108.175.13.7/logo/b1bcfc74fe7d0d96993ddfef.png" group-title="Deportes",DSports 2
+http://108.175.13.7/live/4fe9013a-f218-4c11-bf96-5903e89595c7/ddd6e1bf2fe798de/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="TNT Sports" tvg-logo="http://108.175.13.7/logo/a70a186c76c1b88fb11df67a.png" group-title="Deportes",TNT Sports
+http://108.175.13.7/live/4fe9013a-f218-4c11-bf96-5903e89595c7/985fca4ade071abb/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Fox Deportes USA" tvg-logo="http://108.175.13.7/logo/gen/Rm94IERlcG9ydGVzIFVTQQ.png" group-title="Deportes",Fox Deportes USA
+http://108.175.13.7/live/4fe9013a-f218-4c11-bf96-5903e89595c7/a1412be19b116f3c/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Win Sports Plus" tvg-logo="http://108.175.13.7/logo/1adb134cfbdd14af0d420855.png" group-title="Deportes",Win Sports Plus
+http://108.175.13.7/live/4fe9013a-f218-4c11-bf96-5903e89595c7/08f4cfeb972aef21/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="ESPN Premium Lat" tvg-logo="http://108.175.13.7/logo/594b46397b9c76692680f39c.png" group-title="Deportes",ESPN Premium Lat
+http://108.175.13.7/live/4fe9013a-f218-4c11-bf96-5903e89595c7/0aec80eb00f85084/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="ESPN Premium Argentina" tvg-logo="http://108.175.13.7/logo/594b46397b9c76692680f39c.png" group-title="Deportes",ESPN Premium Argentina
+http://108.175.13.7/live/4fe9013a-f218-4c11-bf96-5903e89595c7/5abefe66e80584e3/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Fox Sports" tvg-logo="http://108.175.13.7/logo/4e936ad790e5fe70e7e78391.png" group-title="Deportes",Fox Sports
+http://108.175.13.7/live/4fe9013a-f218-4c11-bf96-5903e89595c7/b1cae71319c27b8b/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Fox Sports 2" tvg-logo="http://108.175.13.7/logo/41caeeca134bd81cbdc49820.png" group-title="Deportes",Fox Sports 2
+http://108.175.13.7/live/4fe9013a-f218-4c11-bf96-5903e89595c7/337e6457183cd51c/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Fox Sports 3" tvg-logo="http://108.175.13.7/logo/4f9502ae210a65621f9f28cc.png" group-title="Deportes",Fox Sports 3
+http://108.175.13.7/live/4fe9013a-f218-4c11-bf96-5903e89595c7/1eea42910cf56d28/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="TyC Sports" tvg-logo="http://108.175.13.7/logo/5e0220b80f00a8ad4fa27791.png" group-title="Deportes",TyC Sports
+http://108.175.13.7/live/4fe9013a-f218-4c11-bf96-5903e89595c7/d3a1fbf796c305e8/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="ESPN Lat" tvg-logo="http://108.175.13.7/logo/8a45b816d656ab711a85fab4.png" group-title="Deportes",ESPN Lat
+http://108.175.13.7/live/4fe9013a-f218-4c11-bf96-5903e89595c7/5af220dd94707879/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="ESPN Argentina" tvg-logo="http://108.175.13.7/logo/8a45b816d656ab711a85fab4.png" group-title="Deportes",ESPN Argentina
+http://108.175.13.7/live/4fe9013a-f218-4c11-bf96-5903e89595c7/8d37e0cb7c403a57/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="ESPN Colombia" tvg-logo="http://108.175.13.7/logo/8a45b816d656ab711a85fab4.png" group-title="Deportes",ESPN Colombia
+http://108.175.13.7/live/4fe9013a-f218-4c11-bf96-5903e89595c7/5af220dd94707879/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="ESPN 2" tvg-logo="http://108.175.13.7/logo/b8493953b772336ca314e8a1.png" group-title="Deportes",ESPN 2
+http://108.175.13.7/live/4fe9013a-f218-4c11-bf96-5903e89595c7/d17a5dbbec8eef17/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="ESPN 3" tvg-logo="http://108.175.13.7/logo/461993e947d41352e1bd59e6.png" group-title="Deportes",ESPN 3
+http://108.175.13.7/live/4fe9013a-f218-4c11-bf96-5903e89595c7/cf712563ef462594/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="ESPN 4" tvg-logo="http://108.175.13.7/logo/aedf5c1eb4b3e27316440095.png" group-title="Deportes",ESPN 4
+http://108.175.13.7/live/4fe9013a-f218-4c11-bf96-5903e89595c7/48cd58307bc773ed/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="ESPN 5" tvg-logo="http://108.175.13.7/logo/d8396f1020e4fa8520a2de9c.png" group-title="Deportes",ESPN 5
+http://108.175.13.7/live/4fe9013a-f218-4c11-bf96-5903e89595c7/9b869eabe561246d/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="ESPN 6" tvg-logo="http://108.175.13.7/logo/1898d494a53b959bb70ac545.png" group-title="Deportes",ESPN 6
+http://108.175.13.7/live/4fe9013a-f218-4c11-bf96-5903e89595c7/a9b25ea29512d42c/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="ESPN 7" tvg-logo="http://108.175.13.7/logo/af83a6ac17b2968d8c626325.png" group-title="Deportes",ESPN 7
+http://108.175.13.7/live/4fe9013a-f218-4c11-bf96-5903e89595c7/b14757a936bc2347/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="DirecTV Sports" tvg-logo="http://108.175.13.7/logo/f8a22b37fd781c0c525a7478.png" group-title="Deportes",DirecTV Sports
+http://108.175.13.7/live/4fe9013a-f218-4c11-bf96-5903e89595c7/d235eba32f92e572/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="DirecTV Sports 2" tvg-logo="http://108.175.13.7/logo/ba40c5412fd3058ce6df9b20.png" group-title="Deportes",DirecTV Sports 2
+http://108.175.13.7/live/4fe9013a-f218-4c11-bf96-5903e89595c7/395f8892614f9376/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Fox Sports MX" tvg-logo="http://108.175.13.7/logo/aff79366019d2badb63670bd.png" group-title="Deportes",Fox Sports MX
+http://108.175.13.7/live/4fe9013a-f218-4c11-bf96-5903e89595c7/0b9b57e5a96260f5/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Fox Sports 2 MX" tvg-logo="http://108.175.13.7/logo/14127cca8e8171057193216b.png" group-title="Deportes",Fox Sports 2 MX
+http://108.175.13.7/live/4fe9013a-f218-4c11-bf96-5903e89595c7/d35066546ff603ba/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="ESPN MX" tvg-logo="http://108.175.13.7/logo/fb7aead84bf53fda62eced53.png" group-title="Deportes",ESPN MX
+http://108.175.13.7/live/4fe9013a-f218-4c11-bf96-5903e89595c7/2ea0e2c355cb78b9/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="ESPN 2 MX" tvg-logo="http://108.175.13.7/logo/0e1f5a0bba8d8d673fc12120.png" group-title="Deportes",ESPN 2 MX
+http://108.175.13.7/live/4fe9013a-f218-4c11-bf96-5903e89595c7/40e7cb15873a50b1/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="ESPN 3 MX" tvg-logo="http://108.175.13.7/logo/81610f450521d7017b397c93.png" group-title="Deportes",ESPN 3 MX
+http://108.175.13.7/live/4fe9013a-f218-4c11-bf96-5903e89595c7/00dec74a054ca749/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="ESPN 4 MX" tvg-logo="http://108.175.13.7/logo/241fec7e6ae5b0b789ab5cd2.png" group-title="Deportes",ESPN 4 MX
+http://108.175.13.7/live/4fe9013a-f218-4c11-bf96-5903e89595c7/e7b355e09ec3aa1a/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Liga 1" tvg-logo="http://108.175.13.7/logo/eddc1071fe57750e75097a13.png" group-title="Deportes",Liga 1
+http://108.175.13.7/live/4fe9013a-f218-4c11-bf96-5903e89595c7/90768704c21dc639/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Liga 1 Max" tvg-logo="http://108.175.13.7/logo/29e3507193f67f8ea60c5988.png" group-title="Deportes",Liga 1 Max
+http://108.175.13.7/live/4fe9013a-f218-4c11-bf96-5903e89595c7/c7f1fa9e8148c734/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Azteca 7" tvg-logo="http://108.175.13.7/logo/5d7f74ac059d3e70d8bd3dc2.png" group-title="Regionales",Azteca 7
+http://108.175.13.7/live/4fe9013a-f218-4c11-bf96-5903e89595c7/4752ee77887a94cd/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Canal 5" tvg-logo="http://108.175.13.7/logo/64d8956005580de2e204e219.png" group-title="Regionales",Canal 5
+http://108.175.13.7/live/4fe9013a-f218-4c11-bf96-5903e89595c7/a32e0bd6ace56e74/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Latina" tvg-logo="http://108.175.13.7/logo/1fe4f64e87c4fa5c42cc7620.png" group-title="Regionales",Latina
+http://108.175.13.7/live/4fe9013a-f218-4c11-bf96-5903e89595c7/75d2ab2e0c4f85d3/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="America TV" tvg-logo="http://108.175.13.7/logo/c493c5213be894ab8d6ba211.png" group-title="Regionales",America TV
+http://108.175.13.7/live/4fe9013a-f218-4c11-bf96-5903e89595c7/3efede5b07adc931/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Space" tvg-logo="http://108.175.13.7/logo/bb76a3ca0713f7cbf65c565f.png" group-title="Regionales",Space
+http://108.175.13.7/live/4fe9013a-f218-4c11-bf96-5903e89595c7/f2d4e061469df86b/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Warner Bros TV" tvg-logo="http://108.175.13.7/logo/b82513c63d4ab9ceedf710e7.png" group-title="Regionales",Warner Bros TV
+http://108.175.13.7/live/4fe9013a-f218-4c11-bf96-5903e89595c7/6ff5097f46d20384/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="TNT" tvg-logo="http://108.175.13.7/logo/5eeee5315125da9d3190aaa1.png" group-title="Regionales",TNT
+http://108.175.13.7/live/4fe9013a-f218-4c11-bf96-5903e89595c7/61fae734503136dd/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Star Channel" tvg-logo="http://108.175.13.7/logo/1dc16270259ff8ffad574909.png" group-title="Regionales",Star Channel
+http://108.175.13.7/live/4fe9013a-f218-4c11-bf96-5903e89595c7/b2e54744905709eb/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Cinemax" tvg-logo="http://108.175.13.7/logo/d463a354d8ba386f1560b293.png" group-title="Regionales",Cinemax
+http://108.175.13.7/live/4fe9013a-f218-4c11-bf96-5903e89595c7/ebeb6bb536acdd6d/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Cinecanal" tvg-logo="http://108.175.13.7/logo/f0b309548f6ea13180389c32.png" group-title="Regionales",Cinecanal
+http://108.175.13.7/live/4fe9013a-f218-4c11-bf96-5903e89595c7/6708462a28b4a286/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Telefe" tvg-logo="http://108.175.13.7/logo/54a194c0aae0ddb75479b8fa.png" group-title="Regionales",Telefe
+http://108.175.13.7/live/4fe9013a-f218-4c11-bf96-5903e89595c7/ccde72482689d465/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="El Trece" tvg-logo="http://108.175.13.7/logo/d497063e7ab3e294e52d4130.png" group-title="Regionales",El Trece
+http://108.175.13.7/live/4fe9013a-f218-4c11-bf96-5903e89595c7/c41befc99769c7cf/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Telemundo Miami" tvg-logo="http://108.175.13.7/logo/c6c364930b3a99b79417fdea.png" group-title="Regionales",Telemundo Miami
+http://108.175.13.7/live/4fe9013a-f218-4c11-bf96-5903e89595c7/7e27b2d35c953a7c/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="History" tvg-logo="http://108.175.13.7/logo/8a1eecdda27d23d045d867a1.png" group-title="Regionales",History
+http://108.175.13.7/live/4fe9013a-f218-4c11-bf96-5903e89595c7/c5093731811d9a4a/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="History 2" tvg-logo="http://108.175.13.7/logo/8768cc2b697fd3db8604f7e6.png" group-title="Regionales",History 2
+http://108.175.13.7/live/4fe9013a-f218-4c11-bf96-5903e89595c7/743ad9452a9e72ab/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Azteca Uno" tvg-logo="http://108.175.13.7/logo/b335ea1f0ddf423d9ec996fb.png" group-title="Regionales",Azteca Uno
+http://108.175.13.7/live/4fe9013a-f218-4c11-bf96-5903e89595c7/e7cfff108404c2e2/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Tlnovelas" tvg-logo="http://108.175.13.7/logo/a29427573c33642812f84314.png" group-title="Regionales",Tlnovelas
+http://108.175.13.7/live/4fe9013a-f218-4c11-bf96-5903e89595c7/0d6031ee05fc3b77/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Las Estrellas" tvg-logo="http://108.175.13.7/logo/a5e5e0d855eca048da87322e.png" group-title="Regionales",Las Estrellas
+http://108.175.13.7/live/4fe9013a-f218-4c11-bf96-5903e89595c7/d5c191283bf740ac/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Caracol" tvg-logo="http://108.175.13.7/logo/e56759e296ee0aa6e748408a.png" group-title="Regionales",Caracol
+http://108.175.13.7/live/4fe9013a-f218-4c11-bf96-5903e89595c7/241d16fb51624979/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Univision" tvg-logo="http://108.175.13.7/logo/bfc6f07beb82c60c1805f897.png" group-title="Regionales",Univision
+http://108.175.13.7/live/4fe9013a-f218-4c11-bf96-5903e89595c7/40b6578fed6d0829/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="FX" tvg-logo="http://108.175.13.7/logo/732088a279d39d1279c87b9e.png" group-title="Regionales",FX
+http://108.175.13.7/live/4fe9013a-f218-4c11-bf96-5903e89595c7/ff0f8ba6ea9986d2/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Golden Edge" tvg-logo="http://108.175.13.7/logo/71e0cbb618c72d7ae2b132f3.png" group-title="Regionales",Golden Edge
+http://108.175.13.7/live/4fe9013a-f218-4c11-bf96-5903e89595c7/429536ceefe7a6e3/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="TNT Series" tvg-logo="http://108.175.13.7/logo/27d6973821b3e9b9811efe35.png" group-title="Regionales",TNT Series
+http://108.175.13.7/live/4fe9013a-f218-4c11-bf96-5903e89595c7/52d5c2bfff5eb8dc/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="AXN" tvg-logo="http://108.175.13.7/logo/64f3604b57f457dd72ddf9bd.png" group-title="Regionales",AXN
+http://108.175.13.7/live/4fe9013a-f218-4c11-bf96-5903e89595c7/c15b3ee2cf76092b/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Universal TV" tvg-logo="http://108.175.13.7/logo/9246f8efe92cbf1ac93e6c47.png" group-title="Regionales",Universal TV
+http://108.175.13.7/live/4fe9013a-f218-4c11-bf96-5903e89595c7/caedcd7297a5e70a/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Studio Universal" tvg-logo="http://108.175.13.7/logo/1404ca91f17cf837cf4996c2.png" group-title="Regionales",Studio Universal
+http://108.175.13.7/live/4fe9013a-f218-4c11-bf96-5903e89595c7/82e80b126853fdfc/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="AMC" tvg-logo="http://108.175.13.7/logo/0ce27aea0c906701044fab3a.png" group-title="Regionales",AMC
+http://108.175.13.7/live/4fe9013a-f218-4c11-bf96-5903e89595c7/256f6061fc501457/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Nat Geo" tvg-logo="http://108.175.13.7/logo/5a18d82e6aa28830c4645b83.png" group-title="Regionales",Nat Geo
+http://108.175.13.7/live/4fe9013a-f218-4c11-bf96-5903e89595c7/9e9e1cca6f4bb725/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Discovery Channel" tvg-logo="http://108.175.13.7/logo/f66576ff43aedb798d0df208.png" group-title="Regionales",Discovery Channel
+http://108.175.13.7/live/4fe9013a-f218-4c11-bf96-5903e89595c7/3ef990776a196dd3/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Cartoon Network" tvg-logo="http://108.175.13.7/logo/99f642ed061c55e983835fe7.png" group-title="Regionales",Cartoon Network
+http://108.175.13.7/live/4fe9013a-f218-4c11-bf96-5903e89595c7/100b06cb63ad82f2/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Tooncast" tvg-logo="http://108.175.13.7/logo/ad47898a5faea85323cb519f.png" group-title="Regionales",Tooncast
+http://108.175.13.7/live/4fe9013a-f218-4c11-bf96-5903e89595c7/84144fa8f63a194f/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="RCN" tvg-logo="http://108.175.13.7/logo/494a4ec4af2dc55b7feff639.png" group-title="Regionales",RCN
+http://108.175.13.7/live/4fe9013a-f218-4c11-bf96-5903e89595c7/cfc2bd50612f71f5/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Disney Channel" tvg-logo="http://108.175.13.7/logo/a5ad2327867e38efe6c61b96.png" group-title="Regionales",Disney Channel
+http://108.175.13.7/live/4fe9013a-f218-4c11-bf96-5903e89595c7/589f5c9c796d3bfb/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Asomavision (614p)" tvg-logo="http://108.175.13.7/logo/c72a94da58714e1bf0984361.png" group-title="Ecuador",Asomavision (614p)
+http://108.175.13.7/live/4fe9013a-f218-4c11-bf96-5903e89595c7/0c8eeeb25220f4e1/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Ecuavisa Guayaquil (1080p) [Not 24/7]" tvg-logo="http://108.175.13.7/logo/1017cc43769e7eddf21da150.png" group-title="Ecuador",Ecuavisa Guayaquil (1080p) [Not 24/7]
+http://108.175.13.7/live/4fe9013a-f218-4c11-bf96-5903e89595c7/9338d21b5cc6e55d/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Teleamazonas (1080p)" tvg-logo="http://108.175.13.7/logo/30a0e7717fb75e128a40cb3c.png" group-title="Ecuador",Teleamazonas (1080p)
+http://108.175.13.7/live/4fe9013a-f218-4c11-bf96-5903e89595c7/f91a7133b3a76cb2/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Marítimo vs Sporting Braga" tvg-logo="http://108.175.13.7/logo/gen/TWFyw610aW1vIHZzIFNwb3J0aW5nIEJyYWdh.png" group-title="Fútbol · Primeira Liga",Marítimo vs Sporting Braga
+http://108.175.13.7/live/4fe9013a-f218-4c11-bf96-5903e89595c7/9797f32fb9b1d8f6/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="FC Porto vs Nacional" tvg-logo="http://108.175.13.7/logo/gen/RkMgUG9ydG8gdnMgTmFjaW9uYWw.png" group-title="Fútbol · Primeira Liga",FC Porto vs Nacional
+http://108.175.13.7/live/4fe9013a-f218-4c11-bf96-5903e89595c7/9797f32fb9b1d8f6/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="New Orleans Pelicans vs Toronto Raptors" tvg-logo="http://108.175.13.7/logo/gen/TmV3IE9ybGVhbnMgUGVsaWNhbnMgdnMgVG9yb250byBSYXB0b3Jz.png" group-title="Básquet · NBA",New Orleans Pelicans vs Toronto Raptors
+http://108.175.13.7/live/4fe9013a-f218-4c11-bf96-5903e89595c7/03548eaeb489ce96/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Cleveland Cavaliers vs Boston Celtics" tvg-logo="http://108.175.13.7/logo/gen/Q2xldmVsYW5kIENhdmFsaWVycyB2cyBCb3N0b24gQ2VsdGljcw.png" group-title="Básquet · NBA",Cleveland Cavaliers vs Boston Celtics
+http://108.175.13.7/live/4fe9013a-f218-4c11-bf96-5903e89595c7/ebc4f482884a4642/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="New York Giants vs Detroit Lions" tvg-logo="http://108.175.13.7/logo/gen/TmV3IFlvcmsgR2lhbnRzIHZzIERldHJvaXQgTGlvbnM.png" group-title="Fútbol americano · NFL",New York Giants vs Detroit Lions
+http://108.175.13.7/live/4fe9013a-f218-4c11-bf96-5903e89595c7/5bf58315f80e85c7/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Golden State Warriors vs Phoenix Suns" tvg-logo="http://108.175.13.7/logo/gen/R29sZGVuIFN0YXRlIFdhcnJpb3JzIHZzIFBob2VuaXggU3Vucw.png" group-title="Básquet · NBA",Golden State Warriors vs Phoenix Suns
+http://108.175.13.7/live/4fe9013a-f218-4c11-bf96-5903e89595c7/b7d284b3d71d6b88/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Minnesota Timberwolves vs Denver Nuggets" tvg-logo="http://108.175.13.7/logo/gen/TWlubmVzb3RhIFRpbWJlcndvbHZlcyB2cyBEZW52ZXIgTnVnZ2V0cw.png" group-title="Básquet · NBA",Minnesota Timberwolves vs Denver Nuggets
+http://108.175.13.7/live/4fe9013a-f218-4c11-bf96-5903e89595c7/db4615c98641baa3/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Charlotte Hornets vs Miami Heat - NBA League Pass 2" tvg-logo="http://108.175.13.7/logo/d36a6ee9dfcf0cb1f16a3eba.png" group-title="Básquet · NBA",Charlotte Hornets vs Miami Heat - NBA League Pass 2
+http://108.175.13.7/live/4fe9013a-f218-4c11-bf96-5903e89595c7/3fb8464df8cc229c/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Brooklyn Nets vs New York Knicks - NBA League Pass 3" tvg-logo="http://108.175.13.7/logo/53b335ea2d49f29b3fb34028.png" group-title="Básquet · NBA",Brooklyn Nets vs New York Knicks - NBA League Pass 3
+http://108.175.13.7/live/4fe9013a-f218-4c11-bf96-5903e89595c7/4778330c4e667878/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Milwaukee Bucks vs Orlando Magic - NBA League Pass 4" tvg-logo="http://108.175.13.7/logo/90f5b04ebde39c4d3069e99c.png" group-title="Básquet · NBA",Milwaukee Bucks vs Orlando Magic - NBA League Pass 4
+http://108.175.13.7/live/4fe9013a-f218-4c11-bf96-5903e89595c7/193986366392cf17/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Washington Wizards vs Cleveland Cavaliers - NBA League Pass 5" tvg-logo="http://108.175.13.7/logo/dca574eb28a214287d28fcc8.png" group-title="Básquet · NBA",Washington Wizards vs Cleveland Cavaliers - NBA League Pass 5
+http://108.175.13.7/live/4fe9013a-f218-4c11-bf96-5903e89595c7/b2e288558ae4da63/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Utah Jazz vs Sacramento Kings - NBA League Pass 6" tvg-logo="http://108.175.13.7/logo/gen/VXRhaCBKYXp6IHZzIFNhY3JhbWVudG8gS2luZ3MgLSBOQkEgTGVhZ3VlIFBhc3MgNg.png" group-title="Básquet · NBA",Utah Jazz vs Sacramento Kings - NBA League Pass 6
+http://108.175.13.7/live/4fe9013a-f218-4c11-bf96-5903e89595c7/25b89368e685b503/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Portland Trail Blazers vs Detroit Pistons - NBA League Pass 7" tvg-logo="http://108.175.13.7/logo/46b5ab6764aaa55972bfe547.png" group-title="Básquet · NBA",Portland Trail Blazers vs Detroit Pistons - NBA League Pass 7
+http://108.175.13.7/live/4fe9013a-f218-4c11-bf96-5903e89595c7/c5e5b9a328580adf/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Atlanta Hawks vs San Antonio Spurs - NBA League Pass 8" tvg-logo="http://108.175.13.7/logo/d8b1c31db5d213156a42ebc2.png" group-title="Básquet · NBA",Atlanta Hawks vs San Antonio Spurs - NBA League Pass 8
+http://108.175.13.7/live/4fe9013a-f218-4c11-bf96-5903e89595c7/a3fd489f859ea2f1/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Indiana Pacers vs Denver Nuggets - NBA League Pass 9" tvg-logo="http://108.175.13.7/logo/866f8c2cd6b9daa2f04d2527.png" group-title="Básquet · NBA",Indiana Pacers vs Denver Nuggets - NBA League Pass 9
+http://108.175.13.7/live/4fe9013a-f218-4c11-bf96-5903e89595c7/10b1aecd13105dd9/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Minnesota Timberwolves vs Golden State Warriors - NBA League Pass 10" tvg-logo="http://108.175.13.7/logo/03e49ad8c834042d7d765268.png" group-title="Básquet · NBA",Minnesota Timberwolves vs Golden State Warriors - NBA League Pass 10
+http://108.175.13.7/live/4fe9013a-f218-4c11-bf96-5903e89595c7/39ffef29ab5ce713/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Philadelphia 76ers vs Los Angeles Clippers - NBA League Pass 11" tvg-logo="http://108.175.13.7/logo/cf3e6dbc09a2b99901495f4a.png" group-title="Básquet · NBA",Philadelphia 76ers vs Los Angeles Clippers - NBA League Pass 11
+http://108.175.13.7/live/4fe9013a-f218-4c11-bf96-5903e89595c7/0a65f79866dab44b/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Memphis Grizzlies vs Los Angeles Lakers - NBA League Pass 12" tvg-logo="http://108.175.13.7/logo/48dc181ae42c45c487240d1c.png" group-title="Básquet · NBA",Memphis Grizzlies vs Los Angeles Lakers - NBA League Pass 12
+http://108.175.13.7/live/4fe9013a-f218-4c11-bf96-5903e89595c7/3d67aee339669325/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Olímpico vs Quimsa - TyC Sports" tvg-logo="http://108.175.13.7/logo/gen/T2zDrW1waWNvIHZzIFF1aW1zYSAtIFR5QyBTcG9ydHM.png" group-title="Fútbol · Liga Nacional de Básquet",Olímpico vs Quimsa - TyC Sports
+http://108.175.13.7/live/4fe9013a-f218-4c11-bf96-5903e89595c7/fe24a1e3ea288530/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Jacksonville Jaguars vs Dallas Cowboys - ESPN 2" tvg-logo="http://108.175.13.7/logo/07b0fcf097fffeeeb861b13a.png" group-title="Fútbol americano · NFL",Jacksonville Jaguars vs Dallas Cowboys - ESPN 2
+http://108.175.13.7/live/4fe9013a-f218-4c11-bf96-5903e89595c7/2babb56e288f67ee/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Jacksonville Jaguars vs Dallas Cowboys - ESPN 2 AR" tvg-logo="http://108.175.13.7/logo/07b0fcf097fffeeeb861b13a.png" group-title="Fútbol americano · NFL",Jacksonville Jaguars vs Dallas Cowboys - ESPN 2 AR
+http://108.175.13.7/live/4fe9013a-f218-4c11-bf96-5903e89595c7/2bbc22c3b8ce8625/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Jacksonville Jaguars vs Dallas Cowboys - Telemundo" tvg-logo="http://108.175.13.7/logo/07b0fcf097fffeeeb861b13a.png" group-title="Fútbol americano · NFL",Jacksonville Jaguars vs Dallas Cowboys - Telemundo
+http://108.175.13.7/live/4fe9013a-f218-4c11-bf96-5903e89595c7/686c5db584b4eb6f/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="New Orleans Pelicans vs Toronto Raptors - NBA League Pass 1" tvg-logo="http://108.175.13.7/logo/3e1be0f5d927b915587ff2fc.png" group-title="Básquet · NBA",New Orleans Pelicans vs Toronto Raptors - NBA League Pass 1
+http://108.175.13.7/live/4fe9013a-f218-4c11-bf96-5903e89595c7/f1181d68a61ebb7f/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Cleveland Cavaliers vs Boston Celtics - NBA League Pass 2" tvg-logo="http://108.175.13.7/logo/9a7f7d142acde72ccf8e43bb.png" group-title="Básquet · NBA",Cleveland Cavaliers vs Boston Celtics - NBA League Pass 2
+http://108.175.13.7/live/4fe9013a-f218-4c11-bf96-5903e89595c7/3fb8464df8cc229c/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Golden State Warriors vs Phoenix Suns - NBA League Pass 3" tvg-logo="http://108.175.13.7/logo/9c335286f0053768cf6a01ae.png" group-title="Básquet · NBA",Golden State Warriors vs Phoenix Suns - NBA League Pass 3
+http://108.175.13.7/live/4fe9013a-f218-4c11-bf96-5903e89595c7/4778330c4e667878/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Minnesota Timberwolves vs Denver Nuggets - NBA League Pass 4" tvg-logo="http://108.175.13.7/logo/03e49ad8c834042d7d765268.png" group-title="Básquet · NBA",Minnesota Timberwolves vs Denver Nuggets - NBA League Pass 4
+http://108.175.13.7/live/4fe9013a-f218-4c11-bf96-5903e89595c7/193986366392cf17/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Platense vs Boca Juniors - TyC Sports" tvg-logo="http://108.175.13.7/logo/gen/UGxhdGVuc2UgdnMgQm9jYSBKdW5pb3JzIC0gVHlDIFNwb3J0cw.png" group-title="Fútbol · Liga Nacional de Básquet",Platense vs Boca Juniors - TyC Sports
+http://108.175.13.7/live/4fe9013a-f218-4c11-bf96-5903e89595c7/fe24a1e3ea288530/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="New York Giants vs Detroit Lions - ESPN 2" tvg-logo="http://108.175.13.7/logo/edde5c00265c7174a5ed410c.png" group-title="Fútbol americano · NFL",New York Giants vs Detroit Lions - ESPN 2
+http://108.175.13.7/live/4fe9013a-f218-4c11-bf96-5903e89595c7/2babb56e288f67ee/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="New York Giants vs Detroit Lions - ESPN 2 AR" tvg-logo="http://108.175.13.7/logo/edde5c00265c7174a5ed410c.png" group-title="Fútbol americano · NFL",New York Giants vs Detroit Lions - ESPN 2 AR
+http://108.175.13.7/live/4fe9013a-f218-4c11-bf96-5903e89595c7/2bbc22c3b8ce8625/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="New York Giants vs Detroit Lions - ESPN Deportes" tvg-logo="http://108.175.13.7/logo/edde5c00265c7174a5ed410c.png" group-title="Fútbol americano · NFL",New York Giants vs Detroit Lions - ESPN Deportes
+http://108.175.13.7/live/4fe9013a-f218-4c11-bf96-5903e89595c7/b99d29e0595685a5/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Fase de grupos - DSports 2" tvg-logo="http://108.175.13.7/logo/gen/RmFzZSBkZSBncnVwb3MgLSBEU3BvcnRzIDI.png" group-title="Fútbol · LaLiga FC Futures",Fase de grupos - DSports 2
+http://108.175.13.7/live/4fe9013a-f218-4c11-bf96-5903e89595c7/02177cb664581f52/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Cuartos de final - DSports 2" tvg-logo="http://108.175.13.7/logo/gen/Q3VhcnRvcyBkZSBmaW5hbCAtIERTcG9ydHMgMg.png" group-title="Fútbol · LaLiga FC Futures",Cuartos de final - DSports 2
+http://108.175.13.7/live/4fe9013a-f218-4c11-bf96-5903e89595c7/02177cb664581f52/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Marítimo vs Sporting Braga - DSports PE" tvg-logo="http://108.175.13.7/logo/fb77126ec9319924b6df253c.png" group-title="Fútbol · Primeira Liga",Marítimo vs Sporting Braga - DSports PE
+http://108.175.13.7/live/4fe9013a-f218-4c11-bf96-5903e89595c7/cb192323686063f0/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Marítimo vs Sporting Braga - DSports CL" tvg-logo="http://108.175.13.7/logo/fb77126ec9319924b6df253c.png" group-title="Fútbol · Primeira Liga",Marítimo vs Sporting Braga - DSports CL
+http://108.175.13.7/live/4fe9013a-f218-4c11-bf96-5903e89595c7/2ed0c52116564b96/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Marítimo vs Sporting Braga - DSports COL" tvg-logo="http://108.175.13.7/logo/fb77126ec9319924b6df253c.png" group-title="Fútbol · Primeira Liga",Marítimo vs Sporting Braga - DSports COL
+http://108.175.13.7/live/4fe9013a-f218-4c11-bf96-5903e89595c7/1aa5200ce6dbd3db/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Marítimo vs Sporting Braga - DSports AR" tvg-logo="http://108.175.13.7/logo/fb77126ec9319924b6df253c.png" group-title="Fútbol · Primeira Liga",Marítimo vs Sporting Braga - DSports AR
+http://108.175.13.7/live/4fe9013a-f218-4c11-bf96-5903e89595c7/1b834b94ad2d12f7/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="FC Porto vs Nacional - DSports PE" tvg-logo="http://108.175.13.7/logo/4b3db9795dfb1b5b124cbbf4.png" group-title="Fútbol · Primeira Liga",FC Porto vs Nacional - DSports PE
+http://108.175.13.7/live/4fe9013a-f218-4c11-bf96-5903e89595c7/cb192323686063f0/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="FC Porto vs Nacional - DSports CL" tvg-logo="http://108.175.13.7/logo/4b3db9795dfb1b5b124cbbf4.png" group-title="Fútbol · Primeira Liga",FC Porto vs Nacional - DSports CL
+http://108.175.13.7/live/4fe9013a-f218-4c11-bf96-5903e89595c7/2ed0c52116564b96/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="FC Porto vs Nacional - DSports COL" tvg-logo="http://108.175.13.7/logo/4b3db9795dfb1b5b124cbbf4.png" group-title="Fútbol · Primeira Liga",FC Porto vs Nacional - DSports COL
+http://108.175.13.7/live/4fe9013a-f218-4c11-bf96-5903e89595c7/1aa5200ce6dbd3db/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="FC Porto vs Nacional - DSports AR" tvg-logo="http://108.175.13.7/logo/4b3db9795dfb1b5b124cbbf4.png" group-title="Fútbol · Primeira Liga",FC Porto vs Nacional - DSports AR
+http://108.175.13.7/live/4fe9013a-f218-4c11-bf96-5903e89595c7/1b834b94ad2d12f7/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Ferro vs San Lorenzo - DSports 2" tvg-logo="http://108.175.13.7/logo/gen/RmVycm8gdnMgU2FuIExvcmVuem8gLSBEU3BvcnRzIDI.png" group-title="Fútbol · Liga Nacional de Básquet",Ferro vs San Lorenzo - DSports 2
+http://108.175.13.7/live/4fe9013a-f218-4c11-bf96-5903e89595c7/02177cb664581f52/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Vaqueros de Montería vs Leones de Barranquilla - ESPN 5" tvg-logo="http://108.175.13.7/logo/gen/VmFxdWVyb3MgZGUgTW9udGVyw61hIHZzIExlb25lcyBkZSBCYXJyYW5xdWlsbGEgLSBFU1BOIDU.png" group-title="Fútbol · Liga Profesional de Béisbol",Vaqueros de Montería vs Leones de Barranquilla - ESPN 5
+http://108.175.13.7/live/4fe9013a-f218-4c11-bf96-5903e89595c7/cf9a1d8fe447bafd/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Dragon Ball Super: Beerus (2026) 24/7" tvg-logo="http://108.175.13.7/logo/6c3ebf852f53740c12f2ef29.png" group-title="24/7",Dragon Ball Super: Beerus (2026) 24/7
+http://216.225.195.132/live/4fe9013a-f218-4c11-bf96-5903e89595c7/6bd6fe3707b3ef2a/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Los Simpson (1989) 24/7" tvg-logo="http://108.175.13.7/logo/3a16bd0a4505ae9ceba6c3cd.png" group-title="24/7",Los Simpson (1989) 24/7
+http://216.225.195.132/live/4fe9013a-f218-4c11-bf96-5903e89595c7/2b9aad6e52297808/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Test2" tvg-logo="http://108.175.13.7/logo/gen/VGVzdDI.png" group-title="Otros",Test2
+http://216.225.195.132/live/4fe9013a-f218-4c11-bf96-5903e89595c7/93f447263b536e3b/index.m3u8
