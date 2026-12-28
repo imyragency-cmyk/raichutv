@@ -70,6 +70,7 @@
   function bindNavigation() {
     const titles = {
       dashboard: "Escritorio",
+      smart: "Importador Inteligente",
       live: "Listas TV en Vivo",
       vod: "Películas y Series VOD",
       epg: "Guía EPG (XMLTV)",
@@ -581,5 +582,198 @@
       }
     };
     reader.readAsText(file);
+  };
+
+  // ==================== SMART IMPORTER (AUTO-SPLIT LIVE/VOD + BACKUP OPCIÓN 2/3/4) ====================
+  const SAFE_ADULT_EXCL = /\b(adult\s*swim|la\s*sexta|lasexta|sexta\s*tv)\b/i;
+  const ADULT_BLOCK_RE = /(?:\bxxx\b|x\s*x\s*x|\+\s*18|\b18\s*\+|\bmayores\s*(?:de\s*)?18\b|\badult(?:o|os|s)?\b|\bporno?\b|pornhub|xvideos|xnxx|redtube|youporn|brazzers|playboy|penthouse|hustler|dorcel|sextreme|sextv|\bsex\s*tv\b|\bsexy\s*tv\b|\bhot\s*tv\b|\bprivate\s*tv\b|\bvenus\b|\bvivid\b|\bhentai\b|\berotic(?:o|a|os|as)?\b|\bnsfw\b|\bonlyfans\b)/i;
+  const PREFIX_CLEAN_RE = /^(?:[🟢🟡🔴⚪🔵⚡⭐]+\s*)?(?:P\d+\s*[-–:|]\s*)?/u;
+  const MIRROR_SUFFIX_RE = /\s*(?:[\[(]\s*(?:opci[oó]n|opc\.?)\s*\d+\s*[\])]|\bopc(?:i[oó]n)?\.?\s*\d+\b|\[v\d+\])/gi;
+
+  let smartParsed = null;
+
+  function isAdultText(text) {
+    const norm = (text || "").normalize("NFD").replace(/[\u0300-\u036f]/g, "");
+    const scrubbed = norm.replace(SAFE_ADULT_EXCL, " ");
+    return ADULT_BLOCK_RE.test(scrubbed);
+  }
+
+  function analyzeSmartContent() {
+    const raw = $("smartText").value || "";
+    const blockAdult = $("smartBlockAdult").checked;
+    const liveEntries = [];
+    const vodEntries = [];
+    const seenLive = new Set();
+    const seenVod = new Set();
+    let movieCount = 0, epCount = 0, adultBlocked = 0;
+    const seriesSet = new Set();
+
+    let extinf = "";
+    for (const lineRaw of raw.split(/\r?\n/)) {
+      const line = lineRaw.trim();
+      if (!line || line.toUpperCase().startsWith("#EXTM3U")) continue;
+      if (line.startsWith("#EXTINF:")) { extinf = line; continue; }
+      if (line.startsWith("#")) continue;
+      if (/^https?:\/\//i.test(line)) {
+        if (!extinf) {
+          const fallbackTitle = line.split("/").pop() || "Canal";
+          extinf = `#EXTINF:-1,${fallbackTitle}`;
+        }
+        const comma = extinf.lastIndexOf(",");
+        const head = comma >= 0 ? extinf.slice(0, comma) : extinf;
+        const rawTitle = comma >= 0 ? extinf.slice(comma + 1).trim() : "Canal";
+        if (blockAdult && isAdultText(extinf + " " + line)) {
+          adultBlocked++;
+          extinf = "";
+          continue;
+        }
+        const isVod = /\/(?:movie|series)\//i.test(line) || /\.(?:mp4|mkv|avi)(?:\?|$)/i.test(line) || SERIES_EP_RE.test(rawTitle);
+        if (isVod) {
+          if (!seenVod.has(line)) {
+            seenVod.add(line);
+            vodEntries.push({ extinf, url: line });
+            const sm = rawTitle.match(SERIES_EP_RE);
+            if (sm) {
+              epCount++;
+              const show = rawTitle.slice(0, sm.index).replace(/[\-–:|]+\s*$/, "").trim() || rawTitle;
+              seriesSet.add(show.toLowerCase());
+            } else {
+              movieCount++;
+            }
+          }
+        } else {
+          if (!seenLive.has(line)) {
+            seenLive.add(line);
+            const cleanTitle = rawTitle.replace(PREFIX_CLEAN_RE, "").replace(MIRROR_SUFFIX_RE, "").trim() || rawTitle;
+            liveEntries.push({ extinf: `${head},${cleanTitle}`, url: line });
+          }
+        }
+        extinf = "";
+      }
+    }
+
+    smartParsed = { liveEntries, vodEntries, movieCount, epCount, seriesCount: seriesSet.size, adultBlocked };
+    $("smLiveCount").textContent = liveEntries.length;
+    $("smMovieCount").textContent = movieCount;
+    $("smSeriesCount").textContent = `${seriesSet.size} (${epCount})`;
+    $("smAdultCount").textContent = adultBlocked;
+
+    const total = liveEntries.length + vodEntries.length;
+    if (!total) {
+      $("smartSummaryText").textContent = "No se detectaron enlaces válidos todavía.";
+    } else {
+      const modeLabel = $("smartPriority").value === "backup"
+        ? "se agregará detrás de la principal para que los repetidos funcionen como Opción 2/3/4 automática"
+        : "se agregará al principio con Prioridad 1";
+      $("smartSummaryText").textContent = `Listo para publicar: ${liveEntries.length} canales en vivo y ${vodEntries.length} títulos VOD (${movieCount} pelis, ${seriesSet.size} series). En la app, ${modeLabel}.`;
+    }
+  }
+
+  async function ghUploadRawFile(remotePath, textContent, commitMsg) {
+    const { owner, repo, branch, token } = ghSettings;
+    const apiUrl = `https://api.github.com/repos/${owner}/${repo}/contents/${remotePath}`;
+    const headers = {
+      Accept: "application/vnd.github+json",
+      Authorization: `Bearer ${token}`,
+      "Content-Type": "application/json"
+    };
+    let sha = null;
+    const check = await fetch(`${apiUrl}?ref=${encodeURIComponent(branch)}`, { headers });
+    if (check.ok) sha = (await check.json()).sha;
+    const payload = {
+      message: commitMsg,
+      content: btoa(unescape(encodeURIComponent(textContent))),
+      branch
+    };
+    if (sha) payload.sha = sha;
+    const put = await fetch(apiUrl, { method: "PUT", headers, body: JSON.stringify(payload) });
+    if (!put.ok) throw new Error(`HTTP ${put.status} subiendo ${remotePath}`);
+    return `https://raw.githubusercontent.com/${owner}/${repo}/${branch}/${remotePath}`;
+  }
+
+  $("btnSmartAnalyze").onclick = analyzeSmartContent;
+  $("smartText").addEventListener("input", analyzeSmartContent);
+  $("smartBlockAdult").addEventListener("change", analyzeSmartContent);
+  $("smartPriority").addEventListener("change", analyzeSmartContent);
+
+  $("smartFile").addEventListener("change", (ev) => {
+    const file = ev.target.files?.[0];
+    if (!file) return;
+    if (!$("smartName").value.trim()) {
+      $("smartName").value = file.name.replace(/\.(txt|m3u8?)$/i, "");
+    }
+    const reader = new FileReader();
+    reader.onload = () => {
+      $("smartText").value = reader.result || "";
+      analyzeSmartContent();
+    };
+    reader.readAsText(file);
+  });
+
+  $("btnSmartFetchUrl").onclick = async () => {
+    const url = normalizeGitHubUrl($("smartUrl").value);
+    if (!url) return showToast("Ingresá una URL válida.", true);
+    try {
+      showToast("Descargando lista para analizar...");
+      const res = await fetch(url);
+      if (!res.ok) throw new Error("HTTP " + res.status);
+      const txt = await res.text();
+      $("smartText").value = txt;
+      if (!$("smartName").value.trim()) {
+        $("smartName").value = url.split("/").pop()?.replace(/\.(m3u8?|txt)$/i, "") || "Lista Extra";
+      }
+      analyzeSmartContent();
+      showToast("Lista descargada y analizada correctamente.");
+    } catch (e) {
+      showToast("El navegador bloqueó la descarga directa (HTTP/CORS). Descargá el .m3u en tu PC y cargalo con el botón 'Elegir archivo' de abajo.", true);
+    }
+  };
+
+  $("btnSmartPublish").onclick = async () => {
+    analyzeSmartContent();
+    if (!smartParsed || (!smartParsed.liveEntries.length && !smartParsed.vodEntries.length)) {
+      return showToast("Primero analizá una lista con al menos 1 enlace válido.", true);
+    }
+    saveGhSettings();
+    if (!ghSettings.token) {
+      return showToast("Configurá primero tu GitHub Personal Access Token en 'Conexión GitHub'.", true);
+    }
+    const name = $("smartName").value.trim() || "Lista Extra";
+    const slug = name.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "") || ("lista-" + Date.now());
+    const isBackup = $("smartPriority").value === "backup";
+
+    try {
+      showToast("Separando y publicando listas en GitHub...");
+      if (smartParsed.liveEntries.length) {
+        const m3u = "#EXTM3U\n" + smartParsed.liveEntries.map((e) => `${e.extinf}\n${e.url}`).join("\n") + "\n";
+        const rawUrl = await ghUploadRawFile(`playlists/live-${slug}.m3u`, m3u, `RaichuTV Studio: subir live-${slug}.m3u`);
+        config.livePlaylists = (config.livePlaylists || []).filter((x) => x.id !== `live_${slug}`);
+        const entry = { id: `live_${slug}`, name: isBackup ? `${name} (Respaldo)` : name, url: rawUrl, enabled: true, order: 0 };
+        if (isBackup) {
+          config.livePlaylists.push(entry);
+        } else {
+          config.livePlaylists.unshift(entry);
+        }
+        reindexOrder(config.livePlaylists);
+      }
+
+      if (smartParsed.vodEntries.length) {
+        const m3u = "#EXTM3U\n" + smartParsed.vodEntries.map((e) => `${e.extinf}\n${e.url}`).join("\n") + "\n";
+        const rawUrl = await ghUploadRawFile(`playlists/vod-${slug}.m3u`, m3u, `RaichuTV Studio: subir vod-${slug}.m3u`);
+        config.vodPlaylists = (config.vodPlaylists || []).filter((x) => x.id !== `vod_${slug}`);
+        config.vodPlaylists.push({ id: `vod_${slug}`, name: isBackup ? `${name} (VOD Respaldo)` : `${name} (VOD)`, type: "m3u", url: rawUrl, enabled: true });
+      }
+
+      saveLocalConfig();
+      renderLiveList();
+      renderVodList();
+      await publishToGitHub();
+      $("smartText").value = "";
+      $("smartUrl").value = "";
+      $("smartName").value = "";
+      analyzeSmartContent();
+    } catch (e) {
+      showToast("Error publicando desde Importador Inteligente: " + e.message, true);
+    }
   };
 })();
