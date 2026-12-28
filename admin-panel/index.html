@@ -19,6 +19,7 @@
 
       <nav class="wp-nav" id="navMenu">
         <button class="nav-item active" data-section="dashboard">🏠 Escritorio</button>
+        <button class="nav-item" data-section="smart">⚡ Importador Inteligente</button>
         <button class="nav-item" data-section="live">📺 Listas TV en Vivo</button>
         <button class="nav-item" data-section="vod">🎬 Películas y Series VOD</button>
         <button class="nav-item" data-section="epg">🗓️ Guía EPG</button>
@@ -96,6 +97,63 @@
             <li>Agregá, editá o reemplazá listas caídas en <b>Listas TV en Vivo</b> o <b>Películas y Series VOD</b>.</li>
             <li>Tocá <b>Publicar en GitHub</b>: se actualiza <code>config.json</code> en <code>imyragency-cmyk/raichutv</code> y todas las apps RaichuTV cargan las listas nuevas automáticamente (ocultas para el usuario final).</li>
           </ol>
+        </div>
+      </section>
+
+      <!-- SMART IMPORTER -->
+      <section class="panel" id="sec-smart">
+        <div class="card">
+          <h2>⚡ Importador Inteligente (Auto-separar Live/VOD + Opción 2/3/4)</h2>
+          <p class="hint">Pegá una URL, elegí un archivo <code>.m3u</code>/<code>.txt</code> o pegá el contenido directo. El analizador separa automáticamente <b>TV en Vivo</b> de <b>Películas/Series</b>, limpia prefijos decorativos (<code>🟢 P1 -</code>, <code>[Opc. 2]</code>), bloquea contenido <b>+18/XXX</b> y coloca la lista detrás de la principal para que los repetidos funcionen como <b>Opción 2, 3 o 4 automática</b>.</p>
+
+          <div class="form-grid">
+            <label>
+              <span>Nombre de la lista</span>
+              <input id="smartName" type="text" placeholder="Ej: Deportes y Pelis Extra" />
+            </label>
+            <label>
+              <span>Modo de prioridad</span>
+              <select id="smartPriority" style="background:#0d0d12;color:#f5f5f5;border:1px solid #2a2a35;border-radius:9px;padding:10px 12px;font-size:14px;">
+                <option value="backup" selected>Opción 2 / 3 / 4 (respaldo automático si se cae el principal)</option>
+                <option value="primary">Prioridad 1 (mostrar estos canales primero)</option>
+              </select>
+            </label>
+          </div>
+
+          <div class="form-row">
+            <input id="smartUrl" type="url" placeholder="https://... o http://... (opcional si cargás archivo o pegás texto)" />
+            <button class="btn-secondary" id="btnSmartFetchUrl">🔍 Descargar y analizar URL</button>
+          </div>
+
+          <div class="form-grid">
+            <label>
+              <span>O elegir archivo .m3u / .m3u8 / .txt desde tu PC/celular</span>
+              <input id="smartFile" type="file" accept=".m3u,.m3u8,.txt" />
+            </label>
+            <label class="check-row" style="align-self:end;padding-bottom:8px;">
+              <input id="smartBlockAdult" type="checkbox" checked />
+              <span>Bloquear automáticamente contenido adulto / +18 / XXX</span>
+            </label>
+          </div>
+
+          <label class="full-field">
+            <span>Contenido M3U / TXT (editable)</span>
+            <textarea id="smartText" rows="6" placeholder="#EXTM3U&#10;#EXTINF:-1 group-title=&quot;Deportes&quot;,🟢 P1 - ESPN&#10;http://..."></textarea>
+          </label>
+
+          <div class="stats-grid" id="smartStatsBox" style="margin-bottom:14px;">
+            <div class="stat-card"><div class="stat-label">Canales TV en Vivo</div><div class="stat-val" id="smLiveCount">0</div></div>
+            <div class="stat-card"><div class="stat-label">Películas VOD</div><div class="stat-val" id="smMovieCount">0</div></div>
+            <div class="stat-card"><div class="stat-label">Series (Episodios)</div><div class="stat-val" id="smSeriesCount">0</div></div>
+            <div class="stat-card"><div class="stat-label">Bloqueados (+18)</div><div class="stat-val" id="smAdultCount">0</div></div>
+          </div>
+
+          <div id="smartSummaryText" class="hint">Cargá una URL, archivo o texto para analizarlo antes de publicar.</div>
+
+          <div class="form-row">
+            <button class="btn-primary" id="btnSmartPublish">☁ Separar y Publicar en GitHub (Opción 2/3/4)</button>
+            <button class="btn-secondary" id="btnSmartAnalyze">🔄 Re-analizar</button>
+          </div>
         </div>
       </section>
 
